@@ -1,0 +1,20 @@
+# To Do
+
+- Incorporte into the function the possibility of modify fit_intercept argumento of the method linearRegression [LinearRegression(fit_intercept=False)]
+- Incorporate into the function the possibility of fitting models with variable demand transformed by Log10
+- Edit docstring of the function
+- Apply Cross Validation
+# Done
+- Use SSH protocol to securetly clone repositories. SSH is the Secure Shell Protocl which provides a secure channel over an unsecured network.
+- Create Documentation of the last function.
+- What is and how to detect overfitting? Overfitting is a possible cause of poor generalization performance of a predictive model [Model Performance on training data is significantly better than the performance on testing data ]. Overfitting can be analyzed for machine learning models by varying key model hyperparameters using learning curves [plot model behavior with train and test dataset]. Although overfitting is a useful tool for analysis, it must not be confused with model selection. Always select a model with best behavior in unseen data. [Good Blog: https://machinelearningmastery.com/overfitting-machine-learning-models/]. Possible solutions: reduce complexity of the model.
+- What is and how to detect underfitting? Undefitting is when your model have bad performance in train and test datasets or its performance are worse in train dataset than test dataset. The way to detect it is ploting learning curves. [Good Blog: https://towardsdatascience.com/is-your-model-overfitting-or-maybe-underfitting-an-example-using-a-neural-network-in-python-4faf155398d2]. Possible solution: increase complexity of the model.
+- Is better a low RMSE or a Hihg RMSE? The best model is which with lowest RMSE value.
+- Create a function that allow create model standarizing variables and using different grades of demand variable [split data, preprocessing[standarize], fit model, get predictions, evaluate and store main information]
+- Get all combination from two or more lists python
+- Get predictions using model_train over X_test data and finally evaluate it.
+- Evaluate the model. To do that it is necessary split data in train and test data.
+- Create new variables: apply standardize technique over demand and price variable.
+- Create scatterplot using demandStandardized and PriceStandardized.
+- Fit polynomial Regression using demand and prices standardized. For do that it is neccessary create others variables that represent higher degrees of variable demand. 
+- Plot predictions genereted by the model.
