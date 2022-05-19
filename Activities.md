@@ -5,6 +5,7 @@
 - Why when it is plotted priceLog10 vs demandLog10 [all data] and it is added prediction using its own arguments to do that I don't remember the function and its argument, the regression is fitted, but when I am gonna fit the model using sklearn Regression it is produced a error.
 -- Use function with all data
 -- Plot X vs Y, X_train vs Y_train and X_test vs Y_test and compare them
+-- Try np.polyfit() and sns.regplot() methods.
 - Try models that capture no linearity relationship
 - Edit docstring of the function
 - Apply Cross Validation
