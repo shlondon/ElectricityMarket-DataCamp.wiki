@@ -1,10 +1,12 @@
 # To Do
-
 - Incorporte into the function the possibility of modify fit_intercept argumento of the method linearRegression [LinearRegression(fit_intercept=False)]
 - Incorporate into the function the possibility of fitting models with variable demand transformed by Log10
+- Try models that capture no linearity relationship
 - Edit docstring of the function
 - Apply Cross Validation
 # Done
+- Test the possibility of modify fit_intercept argumento of the method linearRegression [LinearRegression(fit_intercept=False)]
+- Test the possibility of fitting models with variable demand transformed by Log10
 - Use SSH protocol to securetly clone repositories. SSH is the Secure Shell Protocl which provides a secure channel over an unsecured network.
 - Create Documentation of the last function.
 - What is and how to detect overfitting? Overfitting is a possible cause of poor generalization performance of a predictive model [Model Performance on training data is significantly better than the performance on testing data ]. Overfitting can be analyzed for machine learning models by varying key model hyperparameters using learning curves [plot model behavior with train and test dataset]. Although overfitting is a useful tool for analysis, it must not be confused with model selection. Always select a model with best behavior in unseen data. [Good Blog: https://machinelearningmastery.com/overfitting-machine-learning-models/]. Possible solutions: reduce complexity of the model.
