@@ -1,6 +1,6 @@
 # To Do
 
-- Analyse ==negatives prices== in a complete way
+- Analyse negatives prices
   - How many negatives prices there are?
 - Incorporte into the function the possibility of modify fit_intercept argumento of the method linearRegression [LinearRegression(fit_intercept=False)]
 - Incorporate into the function the possibility of fitting models with variable demand transformed by Log10
