@@ -1,7 +1,7 @@
 # To Do
 
-- Analyse negatives prices
- - How many negatives prices there are?
+- Analyse ==negatives prices== in a complete way
+- How many negatives prices there are?
 - Incorporte into the function the possibility of modify fit_intercept argumento of the method linearRegression [LinearRegression(fit_intercept=False)]
 - Incorporate into the function the possibility of fitting models with variable demand transformed by Log10
 - Why when it is plotted priceLog10 vs demandLog10 [all data] and it is added prediction using its own arguments to do that I don't remember the function and its argument, the regression is fitted, but when I am gonna fit the model using sklearn Regression it is produced a error.
