@@ -11,7 +11,7 @@
 - Edit docstring of the function
 - Apply Cross Validation
 # Done
-- Run function 
+- Run function using only positive energy's price
 - Analyse negatives prices
   - How many negatives prices there are?
     - **There are only three negatives prices, very few of them. So they will be deleted.**
