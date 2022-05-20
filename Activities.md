@@ -1,5 +1,6 @@
 # To Do
 
+- Organize all sketch code. I mean it is necessary to group chunks of code and give to this groups a name.
 - Plot learning curves
   - [ ] Melt df_summary
   - [ ] Create new name variable into melted df
