@@ -1,14 +1,16 @@
 # To Do
 
 - Organize all sketch code. I mean it is necessary to group chunks of code and give to this groups a name.
-- Plot learning curves
-  - [x] Melt df_summary
-  - [x] Create new name variable into melted df
-  - [ ] Create plot
 - Fit winner model with all data and then Plot the variables of the winner model and also the prediction 
 - Edit docstring of the function
 - Apply Cross Validation
+
 # Done
+
+- Plot learning curves
+  - [x] Melt df_summary
+  - [x] Create new name variable into melted df
+  - [x] Create plot
 - Use function with all data
 - Why when it is plotted priceLog10 vs demandLog10 [all data] and it is added prediction using its own arguments to do that I don't remember the function and its argument, the regression is fitted, but when I am gonna fit the model using sklearn Regression it is produced a error.
   - Plot X vs Y, X_train vs Y_train and X_test vs Y_test and compare them
