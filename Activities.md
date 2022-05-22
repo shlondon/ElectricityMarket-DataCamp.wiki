@@ -1,7 +1,8 @@
 # To Do
 
 - Organize all sketch code. I mean it is necessary to group chunks of code and give to this groups a name.
-- Fit winner model with all data and then Plot the variables of the winner model and also the prediction 
+- Fit winner model with all data and then Plot the variables of the winner model and also the prediction.
+  -  [ ] Create plot with variables of the winner model [all data]
 - Edit docstring of the function
 - Apply Cross Validation
 
