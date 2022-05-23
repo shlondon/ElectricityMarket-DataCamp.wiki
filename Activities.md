@@ -1,16 +1,15 @@
 # To Do
 
 - Organize all sketch code. I mean it is necessary to group chunks of code and give to this groups a name.
-- Fit winner model with all data and then Plot the variables of the winner model and also the prediction.
-  -  [x] Create plot with variables of the winner model [all data]
-  -  [ ] Fit winner model with all data
-  -  [ ] Do predictions
-  -  [ ] Plot predictions
 - Edit docstring of the function
 - Apply Cross Validation
 
 # Done
-
+- Fit winner model with all data and then Plot the variables of the winner model and also the prediction.
+  -  [x] Create plot with variables of the winner model [all data]
+  -  [x] Fit winner model with all data
+  -  [x] Do predictions
+  -  [x] Plot predictions
 - Plot learning curves
   - [x] Melt df_summary
   - [x] Create new name variable into melted df
