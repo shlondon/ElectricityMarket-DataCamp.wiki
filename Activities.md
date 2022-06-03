@@ -1,13 +1,15 @@
 # To Do
+- Create subplot graphs with multiples graphs using matplotlib
+- Create description of EnergyDemand section
+
+# Done
 - Create Demand vs rest of variables scatter plot
   - [x] Min_Temperature
   - [x] Max_Temperature
   - [x] Solar_exposure
   - [x] Rainfall
-  - [ ] SchoolDay
-  - [ ] Holiday
-
-# Done
+  - [x] SchoolDay
+  - [x] Holiday
 - Create description about Forecast Model to Energy's Price
 - Create description about energy's price model
 - Create Sketch.ipynb
