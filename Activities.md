@@ -1,8 +1,15 @@
 # To Do
-- Create description about Forecast Model to Energy's Price
-- Create description about energy's price model
+- Create Demand vs rest of variables scatter plot
+  - [x] Min_Temperature
+  - [x] Max_Temperature
+  - [x] Solar_exposure
+  - [x] Rainfall
+  - [ ] SchoolDay
+  - [ ] Holiday
 
 # Done
+- Create description about Forecast Model to Energy's Price
+- Create description about energy's price model
 - Create Sketch.ipynb
 - Edit docstring of the function
 - Organize all sketch code. I mean it is necessary to group chunks of code and give to this groups a name.
