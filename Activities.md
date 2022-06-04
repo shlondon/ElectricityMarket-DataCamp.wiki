@@ -1,8 +1,9 @@
 # To Do
-- Create subplot graphs with multiples graphs using matplotlib
+- Create subplot graphs with multiples graphs using seaborn
 - Create description of EnergyDemand section
 
 # Done
+- Create subplot graphs with multiples graphs using matplotlib
 - Create Demand vs rest of variables scatter plot
   - [x] Min_Temperature
   - [x] Max_Temperature
