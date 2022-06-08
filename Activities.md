@@ -1,5 +1,7 @@
 # To Do
 - Create description of EnergyDemand section
+  - [x] Describe scatter plots
+  - [ ] Describe how models was created
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
