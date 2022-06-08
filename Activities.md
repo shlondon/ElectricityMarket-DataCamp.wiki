@@ -1,4 +1,5 @@
 # To Do
+- Create plots to investigate Simpson's Paradox [EnergyDemand vs SolarExposure]
 - Create description of EnergyDemand section
   - [x] Describe scatter plots
   - [ ] Describe how models was created
