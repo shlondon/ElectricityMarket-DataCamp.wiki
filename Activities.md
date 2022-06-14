@@ -1,9 +1,9 @@
 # To Do
 
-- Create description of EnergyDemand section
+- Create EnergyDemand section
   - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
   - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
-  - [ ] Describe scatter plots
+  - [x] Describe scatter plots
   - [ ] Describe how models was created
 
 # Done
