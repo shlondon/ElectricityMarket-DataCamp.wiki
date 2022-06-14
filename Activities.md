@@ -6,7 +6,7 @@
   - [x] Describe scatter plots
   - [ ] Apply Log10 to numeric data
   - [ ] Transform object variables to numeric
-  - [ ] Create all posible combination between variables [different polynomial levels and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module
+  - [ ] Create all posible combination between variables [different polynomial degrees and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module
   - [ ] Describe how models was created
 
 # Done
