@@ -1,10 +1,9 @@
 # To Do
-- Transform numeric variables to categorical
-  - [ ] Create function that split numeric variable in three parts according to boxplot values
-  - [ ] Apply function
-- Create plots to investigate Simpson's Paradox [EnergyDemand vs SolarExposure]
+
 - Create description of EnergyDemand section
-  - [x] Describe scatter plots
+  - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
+  - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
+  - [ ] Describe scatter plots
   - [ ] Describe how models was created
 
 # Done
