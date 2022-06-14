@@ -4,6 +4,9 @@
   - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
   - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
   - [x] Describe scatter plots
+  - [ ] Apply Log10 to numeric data
+  - [ ] Transform object variables to numeric
+  - [ ] Create all posible combination between variables [different polynomial levels and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module
   - [ ] Describe how models was created
 
 # Done
