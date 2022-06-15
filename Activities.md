@@ -4,9 +4,10 @@
   - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
   - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
   - [x] Describe scatter plots
-  - [ ] Apply Log10 to numeric data
-  - [ ] Transform object variables to numeric
-  - [ ] Create all posible combination between variables [different polynomial degrees and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module
+  - [x] Apply Log10 to numeric data
+  - [x] Transform object variables to numeric
+  - [x] Create all posible combination between variables [different polynomial degrees and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module. THIS PRODUCE INEFICCIENT WAY TO RUN MODEL. IT CREATED A HUGE AMOUNT OF COMBINATION.
+  - [ ] Create comb using Bancolombia Cumplimiento Test.
   - [ ] Describe how models was created
 
 # Done
