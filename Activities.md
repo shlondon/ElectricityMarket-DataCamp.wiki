@@ -7,8 +7,10 @@
   - [x] Apply Log10 to numeric data
   - [x] Transform object variables to numeric
   - [x] Create all posible combination between variables [different polynomial degrees and interactions terms] using PolynomialFeatures method from sklearn.preprocessing module. THIS PRODUCE INEFICCIENT WAY TO RUN MODEL. IT CREATED A HUGE AMOUNT OF COMBINATION.
-  - [ ] Create comb using Bancolombia Cumplimiento Test.
-  - [ ] Describe how models was created
+  - [x] Create comb using Bancolombia Cumplimiento Test.
+  - [x] Create new variables related to time for using in the fit Energy Demand Function process
+  - [x] Organize sketch.py and brainstorm.py files
+  - [ ] Create description of Energy Demand Model Section.
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
