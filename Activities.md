@@ -11,6 +11,7 @@
   - [x] Create new variables related to time for using in the fit Energy Demand Function process
   - [x] Organize sketch.py and brainstorm.py files
   - [ ] Create description of Energy Demand Model Section.
+    - [x] Create description of the parte before SolarExposure relplot
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
