@@ -14,6 +14,8 @@
     - [x] Create description of the parte before SolarExposure relplot
     - [ ] Create description of the parte after SolarExpsure relplot
     - [ ] Create description after models was fitted
+    - [ ] Create Plot that show no effect of period times variables on rainfall variable
+    - [ ] Find models without holiday, school_day and rain features, then select the best model without these variables
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
