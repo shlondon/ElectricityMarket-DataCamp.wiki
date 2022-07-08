@@ -12,6 +12,8 @@
   - [x] Organize sketch.py and brainstorm.py files
   - [ ] Create description of Energy Demand Model Section.
     - [x] Create description of the parte before SolarExposure relplot
+    - [ ] Create description of the parte after SolarExpsure relplot
+    - [ ] Create description after models was fitted
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
