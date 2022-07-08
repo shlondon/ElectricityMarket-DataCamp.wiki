@@ -10,7 +10,7 @@
   - [x] Create comb using Bancolombia Cumplimiento Test.
   - [x] Create new variables related to time for using in the fit Energy Demand Function process
   - [x] Organize sketch.py and brainstorm.py files
-  - [ ] Create description of Energy Demand Model Section.
+  - [x] Create description of Energy Demand Model Section.
     - [x] Create description of the parte before SolarExposure relplot
     - [x] Create description of the parte after SolarExpsure relplot
     - [x] Create description after models was fitted
