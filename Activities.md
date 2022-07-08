@@ -12,10 +12,11 @@
   - [x] Organize sketch.py and brainstorm.py files
   - [ ] Create description of Energy Demand Model Section.
     - [x] Create description of the parte before SolarExposure relplot
-    - [ ] Create description of the parte after SolarExpsure relplot
-    - [ ] Create description after models was fitted
+    - [x] Create description of the parte after SolarExpsure relplot
+    - [x] Create description after models was fitted
+    - [x] Select model that does not take in account holiday, school_day and rainfall variables
     - [ ] Create Plot that show no effect of period times variables on rainfall variable
-    - [ ] Find models without holiday, school_day and rain features, then select the best model without these variables
+    - [x] Find models without holiday, school_day and rain features, then select the best model without these variables
 
 # Done
 - Create subplot graphs with multiples graphs using seaborn
