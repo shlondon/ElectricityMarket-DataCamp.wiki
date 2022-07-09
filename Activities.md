@@ -1,5 +1,17 @@
 # To Do
 
+- Fit weather models for each combination of time periods and select the best combinations.
+ - [X] Rainfall
+ - [ ] Solar Exposure
+ - [ ] Min temperature
+ - [ ] Max temperature
+- Fit winner weather models
+ - [ ] Rainfall
+ - [ ] Solar Exposure
+ - [ ] Min temperature
+ - [ ] Max temperature
+
+# Done
 - Create EnergyDemand section
   - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
   - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
@@ -17,9 +29,6 @@
     - [x] Select model that does not take in account holiday, school_day and rainfall variables
     - [x] Create Plot that show no effect of period times variables on rainfall variable. *Probably there is patters that can help to predict rainfall behavior*
     - [x] Find models without holiday, school_day and rain features, then select the best model without these variables
-    - [ ] Fit models for each weather variable and select the best combinations.
-
-# Done
 - Create subplot graphs with multiples graphs using seaborn
 - Create subplot graphs with multiples graphs using matplotlib
 - Create Demand vs rest of variables scatter plot
