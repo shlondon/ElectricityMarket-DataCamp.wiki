@@ -1,13 +1,9 @@
 # To Do
 
 - Fit weather models for each combination of time periods and select the best combinations.
- - [X] Rainfall
- - [ ] Solar Exposure
- - [ ] Min temperature
- - [ ] Max temperature
+ - [X] Min temperature
+ - [X] Max temperature
 - Fit winner weather models
- - [ ] Rainfall
- - [ ] Solar Exposure
  - [ ] Min temperature
  - [ ] Max temperature
 
