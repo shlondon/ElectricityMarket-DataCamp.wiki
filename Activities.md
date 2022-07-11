@@ -1,13 +1,13 @@
 # To Do
+- Create ForecastEnergyPrice() Function
 
+# Done
 - Fit weather models for each combination of time periods and select the best combinations.
  - [X] Min temperature
  - [X] Max temperature
 - Fit winner weather models
- - [ ] Min temperature
- - [ ] Max temperature
-
-# Done
+ - [X] Min temperature
+ - [X] Max temperature
 - Create EnergyDemand section
   - [x] Recreate description of EnergyDemand vs SolarExposure relationship.
   - [x] Create plots [EnergyDemand vs SolarExposure] and analyze how the relationship changes with others variables.
