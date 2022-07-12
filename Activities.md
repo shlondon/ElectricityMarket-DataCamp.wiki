@@ -1,5 +1,6 @@
 # To Do
 - Create ForecastEnergyPrice() Function
+ - [ ] Create week, month and quarter time periods variables
 
 # Done
 - Fit weather models for each combination of time periods and select the best combinations.
