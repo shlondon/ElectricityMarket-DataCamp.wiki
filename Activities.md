@@ -1,6 +1,7 @@
 # To Do
 - Create ForecastEnergyPrice() Function
- - [ ] Create week, month and quarter time periods variables
+ - [ ] Create time periods variables
+ - [ ] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter.
 
 # Done
 - Fit weather models for each combination of time periods and select the best combinations.
