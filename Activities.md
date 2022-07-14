@@ -1,10 +1,14 @@
 # To Do
 - Create ForecastEnergyPrice() Function
  - [x] Create time periods variables
- - [ ] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter
- - [ ] Update brainstorm file
+ - [x] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter
+ - [x] Update brainstorm file
+ - [ ] Evaluate model
+ - [ ] Plot model
+
 
 # Done
+
 - Fit weather models for each combination of time periods and select the best combinations.
  - [X] Min temperature
  - [X] Max temperature
