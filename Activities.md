@@ -3,7 +3,7 @@
  - [x] Create time periods variables
  - [x] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter
  - [x] Update brainstorm file
- - [ ] Evaluate model
+ - [x] Evaluate model
  - [ ] Plot model
 
 
