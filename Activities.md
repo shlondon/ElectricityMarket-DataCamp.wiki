@@ -8,6 +8,7 @@
  - [ ] Create Models with PriceLog10
  - [ ] Create Models with Price modified [Add a quantity so that the price is always positive]
  - [ ] Create Models with PriceStandardized
+ - [ ] Create scatter plots for price using all time periods variable like it was done with demand
 
 
 # Done
