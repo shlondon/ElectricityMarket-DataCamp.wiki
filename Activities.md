@@ -5,12 +5,9 @@
  - [x] Update brainstorm file
  - [x] Evaluate model
  - [x] The model does not describe the past well, it does not capture the dispersion that exists between the price and demand variables. Possible solution: model the price with time periods using an algorithm that captures non-linearity and iteration between variables such as the Gradient Boosting model
-
- - [ ] Create Models with PriceLog10
- - [ ] Create Models with Price modified [Add a quantity so that the price is always positive]
- - [ ] Create Models with PriceStandardized
- - [ ] Create Model using Gradient Boosting using the same conditions
- - [ ] Create scatter plots for price using all time periods variable like it was done with demand
+ - [x] Create Models with Price modified [Add a quantity so that the price is always positive]
+ - [x] Create Models with PriceStandardized [Add a quantity so that the price is always positive]
+ - [x] Predictions from models with dependent variable in Log10 must be transformed to the initial scale to compare with other models that use initial scale. Learning: The eyes can confuse you, please do not let you leave by log plots, in this case model with all data and without log transformation behaviors better that the model that remove negative price and take log10 in price and demand variable.
 
 # Done
 
