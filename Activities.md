@@ -10,7 +10,8 @@
  - [x] Predictions from models with dependent variable in Log10 must be transformed to the initial scale to compare with other models that use initial scale. Learning: The eyes can confuse you, please do not let you leave by log plots, in this case model with all data and without log transformation behaviors better that the model that remove negative price and take log10 in price and demand variable.
  - [x] Plot Price vs Demand without use log10 transformation instead use outlier price created before.
  - [x] Plot price vs Demand interacting with other like weather and time periods variables.
- - [ ] Create function to fit price model evaluating each combination of regressor variables
+ - [x] Create function to fit price model evaluating each combination of regressor variables
+ - [ ] Verify that Demand Models were fitted using all data
 
 # Done
 
