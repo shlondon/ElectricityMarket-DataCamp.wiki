@@ -12,7 +12,7 @@
  - [x] Plot price vs Demand interacting with other like weather and time periods variables.
  - [x] Create function to fit price model evaluating each combination of regressor variables
  - [x] Add sequence variable with the goal of create price models. Sequence variable represent days like a sequence that start in 0 for the minimum date, 1 for the next one, 2 for the next one and so on.
- - [ ] Verify that Demand Models were fitted using all data
+ - [x] Verify that Demand Models were fitted using all data
  - [ ] Verify that the best model with predictors without transformations is better than the best model with transformed predictors
 
 # Done
