@@ -1,4 +1,9 @@
 # To Do
+- Finish with the section price function
+ - [ ] Write description
+ - [ ] Create plot of the winner model
+
+# Done
 - Create ForecastEnergyPrice() Function
  - [x] Create time periods variables
  - [x] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter
@@ -14,9 +19,7 @@
  - [x] Add sequence variable with the goal of create price models. Sequence variable represent days like a sequence that start in 0 for the minimum date, 1 for the next one, 2 for the next one and so on.
  - [x] Verify that Demand Models were fitted using all data
  - [x] Verify that the best Demand model with predictors without transformations is better than the best model with transformed predictors
- - [ ] Organize brainstorm and sketch files, and re-make demand model section again using the new model, it had new predictor variables.
-
-# Done
+ - [x] Organize brainstorm and sketch files, and re-make demand model section again using the new model, it had new predictor variables.
 
 - Fit weather models for each combination of time periods and select the best combinations.
  - [X] Min temperature
