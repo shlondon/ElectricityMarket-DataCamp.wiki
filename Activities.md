@@ -1,9 +1,11 @@
 # To Do
-- Finish with the section price function
- - [ ] Write description
- - [ ] Create plot of the winner model
+- Finish demand function section
+ - [ ] rewrite section, remember that the best model is being used.
 
 # Done
+- Finish with the section price function
+ - [x] Write description
+ - [x] Create plot of the winner model
 - Create ForecastEnergyPrice() Function
  - [x] Create time periods variables
  - [x] Predict min, max temperature, solar exposure, demand and price using corresponding models. Watch out: the order of variables in each model matter
