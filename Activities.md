@@ -1,9 +1,11 @@
 # To Do
-- Finish demand function section
- - [ ] rewrite section, remember that the best model is being used.
+- Verify weather models
+- Create descriptions for weather models.
 
 # Done
 - Finish with the section price function
+- Finish demand function section
+ - [x] rewrite section, remember that the best model is being used.
  - [x] Write description
  - [x] Create plot of the winner model
 - Create ForecastEnergyPrice() Function
